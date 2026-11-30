@@ -25,7 +25,7 @@ conda-pack==0.6.0
 constantly==15.1.0
 cryptography
 cycler==0.11.0
-daphne==4.0.0
+daphne==4.2.2
 decorator==4.4.2
 deepface==0.0.75
 Django==3.2.18
