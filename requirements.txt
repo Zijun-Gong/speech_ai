@@ -57,7 +57,7 @@ google-auth-oauthlib==0.4.6
 google-pasta==0.2.0
 grpcio==1.48.0
 h5py==3.7.0
-httplib2==0.21.0
+httplib2==0.32.0
 hyperlink==21.0.0
 idna==3.3
 imageio==2.25.1
