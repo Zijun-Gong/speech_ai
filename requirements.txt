@@ -20,7 +20,7 @@ billiard==3.3.0.23
 brotlipy==0.7.0
 cached-property==1.5.2
 cachetools==5.2.0
-celery==3.1.26.post2
+celery==5.2.2
 conda-pack==0.6.0
 constantly==15.1.0
 cryptography
