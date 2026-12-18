@@ -91,7 +91,7 @@ notebook==6.4.12
 numba==0.56.0
 numpy==1.21.6
 oauthlib==3.2.0
-opencv-contrib-python==4.6.0.66
+opencv-contrib-python==4.8.1.78
 opencv-python==4.6.0.66
 opt-einsum==3.3.0
 packaging==21.3
